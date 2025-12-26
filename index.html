@@ -1,10 +1,42 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <meta http-equiv="refresh" content="0; url=https://consurf.github.io/fireboom/launcher" />
-  <title>Bouncing Around...</title>
+  <meta charset="UTF-8">
+  <title>Redirecting...</title>
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+    }
+
+    #bottom-link {
+      position: absolute;
+      bottom: 20px;
+      color: white;
+      text-decoration: underline;
+    }
+  </style>
+
+  <script>
+    // Redirect after 2 seconds
+    setTimeout(function() {
+      window.location.href = "https://consurf.github.io/fireboom/launcher";
+    }, 2000);
+  </script>
 </head>
+
 <body>
-  <p>If you are not redirected automatically, <a href="https://consurf.github.io/fireboom/launcher">click here</a>.</p>
+  <h1>Bouncing around</h1>
+
+  <a id="bottom-link" href="https://consurf.github.io/fireboom/launcher">
+    Click here if you are not redirected
+  </a>
 </body>
 </html>
